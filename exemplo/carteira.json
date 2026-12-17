@@ -1,0 +1,54 @@
+{
+  "goal_monthly": 50000,
+  "reference_month": "2026-12",
+  "contracts": [
+    {
+      "client": "Construtora Alicerce",
+      "monthly_value": 17500,
+      "status": "active",
+      "renewal": "2027-06"
+    },
+    {
+      "client": "Clínica Vitta",
+      "monthly_value": 10500,
+      "status": "active",
+      "renewal": "2027-02"
+    },
+    {
+      "client": "Farma Boa Praça",
+      "monthly_value": 8100,
+      "status": "active",
+      "renewal": "2027-01"
+    },
+    {
+      "client": "TransLog Sul",
+      "monthly_value": 7400,
+      "status": "active",
+      "renewal": "2026-12"
+    },
+    {
+      "client": "Hotel Serra",
+      "monthly_value": 5300,
+      "status": "pending",
+      "renewal": "2027-05"
+    },
+    {
+      "client": "Padaria Central",
+      "monthly_value": 4000,
+      "status": "active",
+      "renewal": "2027-01"
+    },
+    {
+      "client": "Escola Horizonte",
+      "monthly_value": 3100,
+      "status": "churned",
+      "renewal": "2026-08"
+    },
+    {
+      "client": "Café Aroma",
+      "monthly_value": 1900,
+      "status": "draft",
+      "renewal": "2027-10"
+    }
+  ]
+}
